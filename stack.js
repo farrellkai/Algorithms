@@ -13,6 +13,7 @@ const reverseSomeChars = (str, arr) => {
   i = 0;
   while (i < str.length) {
     if (set.has(str[i])) {
+      const char = stack.pop();
     }
     i++;
   }
