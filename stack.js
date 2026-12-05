@@ -3,6 +3,7 @@
 const reverseSomeChars = (str, arr) => {
   const set = new Set(arr);
   const stack = [];
+  let output = '';
 
   let i = 0;
   while (i < str.lentgh) {
