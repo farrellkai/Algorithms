@@ -1,3 +1,5 @@
 // Write a function, reverseSomeChars, that takes in string and an array of characters.
 // The function should return the string with the order of the given characters in reverse.
-const reverseSomeChars = (str, arr) => {};
+const reverseSomeChars = (str, arr) => {
+  const set = new Set(arr);
+};
