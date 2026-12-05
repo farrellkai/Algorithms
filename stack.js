@@ -2,6 +2,7 @@
 // The function should return the string with the order of the given characters in reverse.
 const reverseSomeChars = (str, arr) => {
   const set = new Set(arr);
+  const stack = [];
 
   let i = 0;
   while (i < str.lentgh) {
