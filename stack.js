@@ -15,7 +15,7 @@ const reverseSomeChars = (str, arr) => {
   while (i < str.length) {
     const char = set.has(str[i]) ? stack.pop() : str[i];
     output += char;
-
     i++;
   }
+  return output;
 };
