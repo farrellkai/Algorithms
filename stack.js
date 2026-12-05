@@ -9,4 +9,9 @@ const reverseSomeChars = (str, arr) => {
     if (set.has(str[i])) stack.push(str[i]);
     i++;
   }
+
+  i = 0;
+  while (i < str.length) {
+    i++;
+  }
 };
