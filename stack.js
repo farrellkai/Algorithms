@@ -6,7 +6,7 @@ const reverseSomeChars = (str, arr) => {
   let output = '';
 
   let i = 0;
-  while (i < str.lentgh) {
+  while (i < str.length) {
     if (set.has(str[i])) stack.push(str[i]);
     i++;
   }
